@@ -201,19 +201,43 @@
         </div>
       </div>
 
-      <!-- PROJET 1 -->
+      <!-- PROJET 1 : SAÉ DRONE -->
       <article id="projet-1" class="projet-grand actif">
-        <span class="projet-badge" data-i18n="p1_badge">Projet Académique • SAÉ</span>
-        <h3 data-i18n="p1_titre">1. Situation d'Apprentissage par Évaluation : drones</h3>
-        <p class="projet-intro" data-i18n="p1_intro">
-          L'objectif de cette SAÉ était de découvrir la mécatronique dans un sens très large. 
-          Pour cela nous avions pour consigne dans un premiers temps de permettre l'envol d'un drone quadrimotors et sa stabilité en l'air puis d'assurer les mouvements de bases.
-        </p>
-        <ul class="projet-details">
-          <li data-i18n="p1_li1"><strong>Objectif :</strong> Conception, programmation ou pilotage / analyse de données du drone.</li>
-          <li data-i18n="p1_li2"><strong>Outils & Compétences :</strong> Précisez les logiciels, capteurs ou langages utilisés.</li>
-          <li data-i18n="p1_li3"><strong>Résultat :</strong> Ce que vous avez accompli ou validé lors de la soutenance.</li>
-        </ul>
+        <div class="projet-contenu-grille">
+          <div class="projet-texte">
+            <span class="projet-badge" data-i18n="p1_badge">Projet Académique • Mécatronique (S4)</span>
+            <h3 data-i18n="p1_titre">1. SAÉ Drone Flight — Pilotage & Conception d'un Mini-Drone</h3>
+            <p class="projet-intro" data-i18n="p1_intro">
+              Projet mécatronique mené en équipe de quatre au semestre 4 à l'INSA Hauts-de-France. 
+              L'objectif était d'analyser la chaîne complète permettant le vol d'un mini-drone quadrirotor — 
+              de la génération de poussée jusqu'à l'asservissement — puis de réaliser l'ébauche de conception 
+              d'un drone répondant à un cahier des charges technique.
+            </p>
+            <ul class="projet-details">
+              <li data-i18n="p1_li1">
+                <strong>Architecture embarquée & PWM (STM32) :</strong> Configuration d'un microcontrôleur 
+                STM32 Nucleo-F401RE sous STM32CubeMX : acquisition analogique d'une consigne par potentiomètre 
+                (<code>ADC1_IN1</code> sur <code>PA1</code>), génération d'un signal PWM (<code>TIM2_CH1</code> sur <code>PA5</code>) 
+                pour faire varier la vitesse d'un moteur via une carte de puissance, et communication série (<code>USART1/2</code>).
+              </li>
+              <li data-i18n="p1_li2">
+                <strong>Modélisation & validation expérimentale :</strong> Étude physique de la création de poussée 
+                (ensemble moteur DC et hélice) et confrontation entre le modèle électromécanique théorique et les mesures 
+                relevées sur banc d'essai.
+              </li>
+              <li data-i18n="p1_li3">
+                <strong>Approche système & pré-dimensionnement :</strong> Analyse des capteurs inertiels (IMU / MEMS, 
+                angles d'Euler et quaternions), des boucles de régulation PID et du bilan énergétique en vue du 
+                dimensionnement complet d'un mini-drone quadrirotor.
+              </li>
+            </ul>
+            <a href="https://github.com/oeoeoepdf" class="projet-lien" data-i18n="p1_lien">Voir le projet sur GitHub →</a>
+          </div>
+
+          <div class="projet-visuel">
+            <img src="sae-drone.jpg" alt="Banc d'essai STM32 Nucleo-F401RE et commande moteur de la SAÉ Drone">
+          </div>
+        </div>
       </article>
 
       <!-- PROJET 2 -->
