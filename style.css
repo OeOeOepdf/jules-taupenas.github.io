@@ -520,16 +520,27 @@ section h2 {
   align-items: center;
 }
 
-.etape-texte {
-  width: calc(100% - 1.5rem);
-  box-sizing: border-box;
-  background-color: transparent;
-  border: none;
-  padding: 0.25rem 0.5rem;
-  margin-bottom: 0.75rem;
-  text-align: left;
-  box-shadow: none;
-  transition: transform 0.2s;
+.etape-texte p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #dce4f5;
+}
+
+/* Lien discret sous une étape du parcours */
+.etape-lien {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #f0b45b;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.etape-lien:hover {
+  color: #ffffff;
+  transform: translateX(3px);
 }
 
 .etape-texte:hover {
