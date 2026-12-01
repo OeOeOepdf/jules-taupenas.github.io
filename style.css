@@ -459,11 +459,11 @@ section h2 {
 
 .projet-visuel {
   flex-shrink: 0;
-  width: 265px;
+  width: 285px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 1.15rem;
 }
 
 .projet-media-carte {
@@ -475,17 +475,37 @@ section h2 {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
-.projet-media-carte img,
+/* 1. En haut : grande place pour la vidéo du vol */
 .projet-media-carte video {
   width: 100%;
-  height: 145px;
+  height: 310px;
+  object-fit: cover;
+  display: block;
+  background-color: #1c1c1e;
+}
+
+/* 2. Au milieu (en face des logiciels) : schéma STM32 complet sur fond blanc */
+.projet-media-carte:nth-child(2) img {
+  width: 100%;
+  height: 175px;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 0.4rem;
+  box-sizing: border-box;
+  display: block;
+}
+
+/* 3. En bas : photo de l'asservissement moteur */
+.projet-media-carte:nth-child(3) img {
+  width: 100%;
+  height: 155px;
   object-fit: cover;
   display: block;
   background-color: #1c1c1e;
 }
 
 .projet-media-carte figcaption {
-  padding: 0.4rem 0.65rem;
+  padding: 0.45rem 0.65rem;
   font-size: 0.75rem;
   font-weight: 600;
   color: #525256;
@@ -832,8 +852,12 @@ footer {
     width: 100%;
   }
 
-  .projet-media-carte img,
   .projet-media-carte video {
+    height: 280px;
+  }
+
+  .projet-media-carte:nth-child(2) img,
+  .projet-media-carte:nth-child(3) img {
     height: 200px;
   }
 }
