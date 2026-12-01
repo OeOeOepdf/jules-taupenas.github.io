@@ -273,6 +273,16 @@
         }
       });
     });
+    // Ouvre automatiquement le bon projet lorsqu'on clique depuis le parcours
+    document.querySelectorAll('[data-ouvrir-projet]').forEach((lien) => {
+      lien.addEventListener('click', () => {
+        const idCible = lien.getAttribute('data-ouvrir-projet');
+        const boutonProjet = document.querySelector(`.btn-projet[data-cible="${idCible}"]`);
+        if (boutonProjet) {
+          boutonProjet.click();
+        }
+      });
+    });
   </script>
 
   <!-- =========================================================
@@ -300,7 +310,9 @@
       etape2_titre: `Preparatory Engineering Cycle`,
       etape2_desc: `Core engineering fundamentals in mathematics, physics, and mechanics.`,
       etape3_titre: `Shop-Floor Internship`,
-      etape3_desc: `Hands-on immersion in an industrial environment and field operations.`,
+      etape3_titre: `Shop-Floor Internship: BTR Racing Team`,
+      etape3_desc: `Hands-on discovery of a professional racing team and mechanical maintenance of an SSV.`,
+      etape3_lien: `View in my projects →`,
       etape4_titre: `Current Studies`,
       etape4_desc: `Continuing engineering curriculum and applied technical projects.`,
       parcours_comp_titre: `My passion for engineering and motorsport`,
