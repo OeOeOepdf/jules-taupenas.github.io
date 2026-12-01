@@ -204,38 +204,54 @@
       <!-- PROJET 1 : SAÉ DRONE -->
       <article id="projet-1" class="projet-grand actif">
         <div class="projet-contenu-grille">
+          
+          <!-- Colonne gauche : Texte synthétique + Listing -->
           <div class="projet-texte">
             <span class="projet-badge" data-i18n="p1_badge">Projet Académique • Mécatronique (S4)</span>
-            <h3 data-i18n="p1_titre">1. SAÉ Drone Flight — Pilotage & Conception d'un Mini-Drone</h3>
+            <h3 data-i18n="p1_titre">1. SAÉ Drone Flight — Mini-Quadrirotor</h3>
+            
             <p class="projet-intro" data-i18n="p1_intro">
-              Projet mécatronique mené en équipe de quatre au semestre 4 à l'INSA Hauts-de-France. 
-              L'objectif était d'analyser la chaîne complète permettant le vol d'un mini-drone quadrirotor — 
-              de la génération de poussée jusqu'à l'asservissement — puis de réaliser l'ébauche de conception 
-              d'un drone répondant à un cahier des charges technique.
+              Projet en équipe de 4 au semestre 4 (INSA Hauts-de-France) : analyse expérimentale 
+              de la chaîne de vol d'un mini-drone et pré-dimensionnement mécatronique.
             </p>
+
             <ul class="projet-details">
               <li data-i18n="p1_li1">
-                <strong>Architecture embarquée & PWM (STM32) :</strong> Configuration d'un microcontrôleur 
-                STM32 Nucleo-F401RE sous STM32CubeMX : acquisition analogique d'une consigne par potentiomètre 
-                (<code>ADC1_IN1</code> sur <code>PA1</code>), génération d'un signal PWM (<code>TIM2_CH1</code> sur <code>PA5</code>) 
-                pour faire varier la vitesse d'un moteur via une carte de puissance, et communication série (<code>USART1/2</code>).
+                <strong>Commande moteur :</strong> Variation de vitesse par signal PWM (<code>TIM2_CH1</code>) 
+                piloté par potentiomètre (<code>ADC1_IN1</code>) via carte de puissance.
               </li>
               <li data-i18n="p1_li2">
-                <strong>Modélisation & validation expérimentale :</strong> Étude physique de la création de poussée 
-                (ensemble moteur DC et hélice) et confrontation entre le modèle électromécanique théorique et les mesures 
-                relevées sur banc d'essai.
+                <strong>Essais & Modélisation :</strong> Mesures de poussée et de consommation sur banc 
+                d'essai, confrontées au modèle électromécanique théorique.
               </li>
               <li data-i18n="p1_li3">
-                <strong>Approche système & pré-dimensionnement :</strong> Analyse des capteurs inertiels (IMU / MEMS, 
-                angles d'Euler et quaternions), des boucles de régulation PID et du bilan énergétique en vue du 
-                dimensionnement complet d'un mini-drone quadrirotor.
+                <strong>Conception système :</strong> Étude de la stabilisation (IMU, angles d'Euler, 
+                régulation PID) et dimensionnement d'un quadrirotor sur cahier des charges.
               </li>
             </ul>
+
+            <!-- Listing visuel des logiciels, matériel et compétences -->
+            <div class="projet-competences-bloc">
+              <p class="projet-tags-titre" data-i18n="p1_tags_titre">Compétences, logiciels & matériel :</p>
+              <div class="projet-tags">
+                <span class="tag-item tag-logiciel">STM32CubeMX</span>
+                <span class="tag-item tag-logiciel" data-i18n="p1_tag_code">C embarqué</span>
+                <span class="tag-item">STM32 Nucleo-F401RE</span>
+                <span class="tag-item">PWM / ADC / USART</span>
+                <span class="tag-item" data-i18n="p1_tag_imu">Capteurs IMU / MEMS</span>
+                <span class="tag-item" data-i18n="p1_tag_pid">Asservissement PID</span>
+                <span class="tag-item" data-i18n="p1_tag_meca">Mécatronique</span>
+                <span class="tag-item" data-i18n="p1_tag_test">Banc d'essai</span>
+                <span class="tag-item" data-i18n="p1_tag_team">Travail en équipe (4)</span>
+              </div>
+            </div>
           </div>
 
+          <!-- Colonne droite : Photo du banc d'essai -->
           <div class="projet-visuel">
             <img src="sae-drone.jpg" alt="Banc d'essai STM32 Nucleo-F401RE et commande moteur de la SAÉ Drone">
           </div>
+
         </div>
       </article>
 
@@ -351,11 +367,18 @@
       btn_p2: `2. Industrial Internship`,
       btn_p3: `3. VALMEV`,
       p1_badge: `Academic Project • Mechatronics (S4)`,
-      p1_titre: `1. SAÉ Drone Flight — Mini-Quadrotor Design & Control`,
-      p1_intro: `Mechatronics engineering project carried out in a team of four during Semester 4 at INSA Hauts-de-France. The goal was to analyze the complete chain enabling a mini-quadrotor to fly — from thrust generation to closed-loop attitude control — and to draft the preliminary design of a drone meeting specific engineering requirements.`,
-      p1_li1: `<strong>Embedded Architecture & PWM (STM32):</strong> Configured an STM32 Nucleo-F401RE microcontroller in STM32CubeMX: analog setpoint acquisition via potentiometer (<code>ADC1_IN1</code> on <code>PA1</code>), hardware PWM generation (<code>TIM2_CH1</code> on <code>PA5</code>) to control DC motor speed through a dedicated power driver stage, and serial communication (<code>USART1/2</code>).`,
-      p1_li2: `<strong>Physical Modeling & Experimental Validation:</strong> Investigated thrust generation (DC motor and propeller assembly) and confronted theoretical electromechanical models against real benchtop electrical measurements.`,
-      p1_li3: `<strong>Systems Approach & Preliminary Design:</strong> Studied inertial sensors (IMU / MEMS, Euler angles, and quaternions), PID control loops, and power consumption budgets to size a complete mini-quadrotor prototype.`,
+      p1_titre: `1. SAÉ Drone Flight — Mini-Quadrotor`,
+      p1_intro: `Team project (4 students) in Semester 4 at INSA Hauts-de-France: experimental analysis of a mini-quadrotor flight chain and preliminary mechatronic design.`,
+      p1_li1: `<strong>Motor Control:</strong> DC motor speed control via PWM (<code>TIM2_CH1</code>) driven by a potentiometer (<code>ADC1_IN1</code>) and power stage.`,
+      p1_li2: `<strong>Testing & Modeling:</strong> Benchtop thrust and power measurements compared against theoretical electromechanical models.`,
+      p1_li3: `<strong>System Design:</strong> Attitude estimation study (IMU, Euler angles, PID loops) and preliminary quadrotor sizing.`,
+      p1_tags_titre: `Skills, Software & Hardware:`,
+      p1_tag_code: `Embedded C`,
+      p1_tag_imu: `IMU / MEMS Sensors`,
+      p1_tag_pid: `PID Control`,
+      p1_tag_meca: `Mechatronics`,
+      p1_tag_test: `Bench Testing`,
+      p1_tag_team: `Teamwork (4)`,
       p2_badge: `Work Experience`,
       p2_titre: `2. Industrial Shop-Floor Internship`,
       p2_intro: `Introduce the host company, its industry sector, and your role within the operational team.`,
