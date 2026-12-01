@@ -205,7 +205,7 @@
       <article id="projet-1" class="projet-grand actif">
         <div class="projet-contenu-grille">
           
-          <!-- Colonne gauche : Texte synthétique + Listing avec icônes -->
+          <!-- COLONNE GAUCHE : Texte synthétique + Listing avec icônes -->
           <div class="projet-texte">
             <span class="projet-badge" data-i18n="p1_badge">Projet Académique • Mécatronique (S4)</span>
             <h3 data-i18n="p1_titre">1. SAÉ Drone Flight — Mini-Quadrirotor</h3>
@@ -287,16 +287,36 @@
               </div>
 
             </div>
+
           </div>
 
-          <!-- Colonne droite : Photo du banc d'essai -->
+          <!-- COLONNE DROITE : 3 emplacements empilés (Vidéo en haut, STM32 au milieu, Asservissement en bas) -->
           <div class="projet-visuel">
-            <img src="sae-drone.jpg" alt="Banc d'essai STM32 Nucleo-F401RE et commande moteur de la SAÉ Drone">
+
+            <!-- 1. En haut : Vidéo du vol du drone -->
+            <figure class="projet-media-carte">
+              <video controls muted playsinline preload="metadata">
+                <source src="vol-drone.mp4" type="video/mp4">
+              </video>
+              <figcaption data-i18n="p1_media1">Essai en vol du mini-drone</figcaption>
+            </figure>
+
+            <!-- 2. Au milieu (en face des logiciels) : Capture d'écran STM32 -->
+            <figure class="projet-media-carte">
+              <img src="stm32-config.png" alt="Configuration des broches sous STM32CubeMX">
+              <figcaption data-i18n="p1_media2">Brochage STM32F401RE (STM32CubeMX)</figcaption>
+            </figure>
+
+            <!-- 3. Tout en bas : Photo de l'asservissement / banc d'essai -->
+            <figure class="projet-media-carte">
+              <img src="asservissement-drone.jpg" alt="Banc d'essai et asservissement moteur sur carte STM32">
+              <figcaption data-i18n="p1_media3">Banc d'essai & asservissement</figcaption>
+            </figure>
+
           </div>
 
         </div>
       </article>
-
       <!-- PROJET 2 -->
       <article id="projet-2" class="projet-grand">
         <span class="projet-badge" data-i18n="p2_badge">Expérience Professionnelle</span>
@@ -408,7 +428,7 @@
       btn_p1: `1. Drone Flight (SAÉ)`,
       btn_p2: `2. Industrial Internship`,
       btn_p3: `3. VALMEV`,
-     p1_badge: `Academic Project • Mechatronics (S4)`,
+      p1_badge: `Academic Project • Mechatronics (S4)`,
       p1_titre: `1. SAÉ Drone Flight — Mini-Quadrotor`,
       p1_intro: `Team project (4 students) in Semester 4 at INSA Hauts-de-France: experimental analysis of a mini-quadrotor flight chain and preliminary mechatronic design.`,
       p1_li1: `<strong>Motor Control:</strong> DC motor speed control via PWM signal driven by a potentiometer and a dedicated power driver board.`,
@@ -422,6 +442,9 @@
       p1_tag_meca: `Mechatronics`,
       p1_tag_test: `Bench Testing`,
       p1_tag_team: `Teamwork (4)`,
+      p1_media1: `Mini-drone flight test`,
+      p1_media2: `STM32F401RE Pinout (STM32CubeMX)`,
+      p1_media3: `Test bench & closed-loop control`,
       p2_badge: `Work Experience`,
       p2_titre: `2. Industrial Shop-Floor Internship`,
       p2_intro: `Introduce the host company, its industry sector, and your role within the operational team.`,
