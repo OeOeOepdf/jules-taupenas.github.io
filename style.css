@@ -493,9 +493,54 @@ section h2 {
 }
 
 .projet-lien:hover {
-  text-decoration: underline;
+ /* Mise en page texte + photo à l'intérieur d'une grande fiche projet */
+.projet-contenu-grille {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
 }
 
+.projet-texte {
+  flex: 1;
+}
+
+.projet-visuel {
+  flex-shrink: 0;
+  width: 270px;
+}
+
+.projet-visuel img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  border: 1px solid #e2dfd2;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.projet-details code {
+  background-color: #f5f3e7;
+  color: #2b4570;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.88em;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .projet-contenu-grille {
+    flex-direction: column;
+  }
+
+  .projet-visuel {
+    width: 100%;
+  }
+
+  .projet-visuel img {
+    height: 220px;
+  }
+}
 /* =========================================================
    6. AXE TEMPOREL EN SERPENTIN (TRACÉ AMBRE DORÉ #f0b45b)
    ========================================================= */
