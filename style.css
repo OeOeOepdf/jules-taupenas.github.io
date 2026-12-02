@@ -455,6 +455,7 @@ section h2 {
 
 .projet-texte {
   flex: 1;
+  min-width: 0;
 }
 
 .projet-visuel {
@@ -521,12 +522,13 @@ section h2 {
 }
 
 .projet-tags-titre {
+  width: 100%;
   margin: 0 0 0.55rem 0;
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.76rem;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #6e6e73;
+  color: #2b4570;
 }
 
 .projet-tags {
